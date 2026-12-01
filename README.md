@@ -1,2 +1,0 @@
-# Neva-site
-Neva sitesi
